@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CobaltJarvis.Api/CobaltJarvis.Api.csproj" />
+    <Project Path="src/CobaltJarvis.McpServer/CobaltJarvis.McpServer.csproj" />
+    <Project Path="src/CobaltJarvis.Orchestrator/CobaltJarvis.Orchestrator.csproj" />
+    <Project Path="src/CobaltJarvis.Shared/CobaltJarvis.Shared.csproj" />
+  </Folder>
+</Solution>

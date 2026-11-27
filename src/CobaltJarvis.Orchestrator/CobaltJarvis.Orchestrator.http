@@ -1,0 +1,6 @@
+@CobaltJarvis.Orchestrator_HostAddress = http://localhost:5047
+
+GET {{CobaltJarvis.Orchestrator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
